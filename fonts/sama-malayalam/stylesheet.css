@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'Sama Malayalam';
+    src: url('SamaMalayalam-Bold.woff2') format('woff2'),
+        url('SamaMalayalam-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sama Malayalam Book';
+    src: url('SamaMalayalam-Book.woff2') format('woff2'),
+        url('SamaMalayalam-Book.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sama Malayalam';
+    src: url('SamaMalayalam-ExtraBold.woff2') format('woff2'),
+        url('SamaMalayalam-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sama Malayalam';
+    src: url('SamaMalayalam-Medium.woff2') format('woff2'),
+        url('SamaMalayalam-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sama Malayalam';
+    src: url('SamaMalayalam-Regular.woff2') format('woff2'),
+        url('SamaMalayalam-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sama Malayalam';
+    src: url('SamaMalayalam-SemiBold.woff2') format('woff2'),
+        url('SamaMalayalam-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
